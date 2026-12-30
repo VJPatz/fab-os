@@ -1,0 +1,25 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  // The public demo: made-up data, starts over every day.
+  "name": "fab-os-demo",
+  "main": "src/index.js",
+  "compatibility_date": "2026-11-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "rules": [{ "type": "Text", "globs": ["**/*.sql"], "fallthrough": true }],
+  "assets": { "directory": "public", "binding": "ASSETS", "run_worker_first": ["/", "/api/*"], "html_handling": "auto-trailing-slash" },
+  "durable_objects": { "bindings": [{ "name": "LAB", "class_name": "Lab" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Lab"] }],
+  // SOURCE_URL: your GitHub repo. The licence asks you to offer the source to everyone who uses the app.
+  "vars": { "DEMO": "1", "TIMEZONE": "Asia/Kolkata", "SOURCE_URL": "https://github.com/VJPatz/fab-os" },
+  "observability": { "enabled": true },
+  "env": {
+    // Your real lab: its own address and its own empty database.
+    "lab": {
+      "name": "fab-os-lab",
+      "durable_objects": { "bindings": [{ "name": "LAB", "class_name": "Lab" }] },
+      "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Lab"] }],
+      // Email sign-in: fill both in after turning on Cloudflare Access. See README, step 4.
+      "vars": { "DEMO": "0", "TIMEZONE": "Asia/Kolkata", "SOURCE_URL": "https://github.com/VJPatz/fab-os", "ACCESS_TEAM": "", "ACCESS_AUD": "" }
+    }
+  }
+}

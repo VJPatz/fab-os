@@ -1,0 +1,12 @@
+# Lab data, secrets and people's details never belong in a repository
+*.xlsx
+*.csv
+*.json.gz
+*.db
+.dev.vars*
+.env*
+node_modules/
+.wrangler/
+__pycache__/
+.pytest_cache/
+*.log

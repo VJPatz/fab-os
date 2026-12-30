@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Fab OS user guide</title><link rel="icon" href="/shared/icon.svg"><link rel="stylesheet" href="/guide.css"></head>
+<body><div class="wrap">
+<nav aria-label="Contents"><b>Fab OS guide</b><a href="#setup">1. Put it online</a><a href="#first">2. First sign-in</a><a href="#connect">3. Connect phones and PCs</a><a href="#week">4. Your first week</a><a href="#programs">5. Programs</a><a href="#people">6. People and impact</a><a href="#ask">7. Ask for things</a><a href="#work">8. Projects and tasks</a><a href="#incubation">9. Ideas</a><a href="#stock">10. Stock</a><a href="#machines">11. Machines</a><a href="#library">12. Library and checklists</a><a href="#phone">13. The mobile app</a><a href="#roles">14. Who can do what</a><a href="#privacy">15. Voice and privacy</a><a href="#backup">16. Backups and updates</a><a href="#trouble">17. When something’s wrong</a></nav>
+<main>
+<p class="over">User guide, version 3.1</p><h1>Run your programs from one place</h1>
+<p class="lead">Fab OS shows how every program is doing and what it needs from you. People, sessions, goals, money, risks, parts and machines sit behind it. It runs in your own Cloudflare account, so everyone opens it with a link. No server to look after, no subscription and no AI model.</p>
+<img src="/guide/home.jpg" alt="The home page: each program with its health, then decisions and this week’s sessions">
+
+<h2 id="setup">1. Put it online</h2>
+<p>One person does this once, on a computer. The steps are in the project’s <b>README</b>. After that, everyone else only needs the link.</p>
+<div class="tip"><b>Two copies, on purpose.</b> The public demo holds made-up data and resets every day. Your lab’s copy has its own address and its own database. Never put real data in the demo.</div>
+
+<h2 id="first">2. First sign-in</h2>
+<ol><li>Open your lab’s address. Give the lab a name, make your account, and type the setup code you chose. The first account is the lead.</li><li>Press <b>New program</b> on the home page and pick a template.</li><li>Open your picture, <b>Team</b>, and add your people. With email sign-in, add each person’s email here and in Cloudflare Access. With passwords, each gets a one-time one to replace.</li><li>When you’re ready for stock, go to <b>Settings</b>, <b>Import</b>, and drop in your inventory as an Excel file. From Google Sheets: File, Download, Microsoft Excel. Check the orange notes, then press <b>Import</b>.</li></ol>
+<h3>What the import does with a messy sheet</h3>
+<ul><li>A dash or empty quantity becomes <b>Not counted</b>. Fab OS never invents a number.</li><li>“1k Ohms” and “10k Ohms” stay separate. Identical names are flagged, not merged.</li><li>Chemicals, lithium batteries, sharp tools and mains parts get a hazard mark by name. Check them, since a rule can miss one.</li><li>The file is read in your browser, and your spreadsheet isn’t changed.</li><li>Everything goes in together. If something fails, nothing is added, so you can safely try again.</li></ul>
+
+<h2 id="connect">3. Connect phones and PCs</h2>
+<ol><li>Open the link, or scan the QR code in <b>Settings</b>, <b>Phones</b>. Phones get the mobile app and computers get the desktop app.</li><li>Sign in.</li><li>Put it on the home screen. Android: browser menu, <b>Install app</b>. iPhone: <b>Share</b>, <b>Add to Home Screen</b>.</li></ol>
+<p>On a phone, it keeps opening when the connection drops.</p>
+
+<h2 id="week">4. Your first week</h2>
+<table><tr><th>Day</th><th>Do this</th><th>Why</th></tr><tr><td>1</td><td>Add the team, then your main program from a template. Correct its dates and goals</td><td>Everyone sees the same plan</td></tr><tr><td>2</td><td>Add its learners and mentors, and the next month of sessions</td><td>Attendance and mentor load start working</td></tr><tr><td>3</td><td>Log your three biggest risks and any decision you’re waiting for</td><td>Your lead sees what’s stuck</td></tr><tr><td>4</td><td>Import stock and add machines</td><td>Sessions get checked against real parts</td></tr><tr><td>5</td><td>Post the first update and send the status report</td><td>The report writes itself from here</td></tr></table>
+<p>Two habits make it work: <b>attendance on the day, an update every week.</b> For parts: if you take it, log it.</p>
+
+<h2 id="programs">5. Programs</h2>
+<img src="/guide/program.jpg" alt="A program at risk, with the reasons, latest update and goals">
+<p>Each program has one page with six tabs: overview, plan, people, sessions, goals and money, risks and decisions.</p>
+<table><tr><th>To do this</th><th>Go here</th></tr><tr><td>Start one</td><td><b>Programs</b>, <b>New program</b>. Pick a template: mentorship, school, workshop, internship or partner pilot. You get phases, goals, risks and first tasks, dated from your start</td></tr><tr><td>Run it again</td><td><b>Run it again</b> on its page. The plan, goals and partners carry over with new dates. People, spending and history don’t</td></tr><tr><td>See everything at once</td><td><b>Programs</b>, <b>Timeline</b></td></tr><tr><td>Tell people how it’s going</td><td><b>Post update</b>: your call, what moved, what’s next. Two minutes a week</td></tr><tr><td>Send a report</td><td><b>Status report</b>, then copy it as text or save a PDF</td></tr><tr><td>Get a yes or no</td><td><b>Risks and decisions</b>, <b>Decision</b>. The person gets told, and the answer stays on record</td></tr><tr><td>Track money</td><td><b>Goals and money</b>. Type in expenses. Approved purchase requests count by themselves</td></tr></table>
+<h3>How a program’s health works</h3>
+<p>Every running program starts at 100. Points come off for things in the records, and the page lists each one with a link to fix it:</p>
+<ul><li>a late phase, a passed end date, overdue or blocked tasks</li><li>a goal behind pace, falling attendance, or attendance nobody recorded</li><li>a high risk or issue, or a decision that’s overdue</li><li>learners gone quiet, or without a mentor in mentorships and internships</li><li>money running out early, or a project at risk</li></ul>
+<p>80 and up is on track, 55 to 79 is watch, below that is at risk. The person running it can raise the alarm in an update. They can’t hide one.</p>
+<h3>Goals</h3>
+<p>People enrolled, people who finished, attendance, sessions, learner hours, projects and partners count themselves. For anything else, type the number in. The thin line on a goal shows where it should be by now, if progress were even.</p>
+
+<h2 id="people">6. People and impact</h2>
+<ul><li><b>Learners.</b> Everyone across programs. Filter by who is waiting, who has gone quiet and who finished.</li><li><b>Mentors.</b> Who carries how many learners, sessions and tasks. Look here before you add one more.</li><li><b>Matching.</b> Write a learner’s goal, and Fab OS suggests mentors whose skills match, lightest load first.</li><li><b>Attendance.</b> On a phone, one tap per person. Kits for a session are checked three days ahead.</li><li><b>Impact.</b> Choose dates and a program. You get people reached, learner hours, wins, goals and partners, ready to print or paste.</li></ul>
+<img src="/guide/impact.jpg" alt="The impact report">
+<div class="tip"><b>Learners don’t sign in.</b> Many may be children, so record only what you need. Contacts are visible to admins and that learner’s mentor only. Deleting a learner erases their attendance and notes too, though older backups still hold them.</div>
+
+<h2 id="ask">7. Ask for things</h2>
+<p>Type or speak into the bar on the home page. On a computer, press <code>/</code> from any page. Fab OS shows what it understood as a card. <b>Nothing changes until you confirm.</b></p>
+<img src="/guide/ask.jpg" alt="Asking what is at risk">
+<div class="say"><p><b>Try these</b></p><p><code>How are the programs doing?</code><br><code>Which goals are behind?</code><br><code>Decisions waiting</code><br><code>How is school maker days going?</code><br><code>Add risk exams clash with sessions for school maker days</code><br><code>Who has gone quiet?</code><br><code>Budget left</code><br><code>Remind me to call the principal on Friday for school maker days</code><br><code>Took 3 servo motors for robotic arm</code><br><code>Borrow a multimeter until Friday</code><br><code>Where are the jumper wires?</code> or <code>Arduino kitne hai</code><br><code>What’s running low?</code><br><code>Book the laser cutter tomorrow 3 to 5pm</code><br><code>Printer 2 nozzle is jammed</code><br><code>Is smart dustbin ready?</code><br><code>Can we run glow owl for 40?</code><br><code>Remind me to order filament on 5 Jan</code><br><code>Who has the caliper?</code><br><code>What’s stuck?</code></p></div>
+<p>It works by rules, not AI. It matches names even with typos, plurals and different word order. If two things fit, it asks which one. Teach it your words: open an item, Edit, and fill in <b>Other names people use</b>.</p>
+
+<h2 id="work">8. Projects and tasks</h2>
+<img src="/guide/project.jpg" alt="A project with its readiness check, task board and parts">
+<ul><li><b>Is it ready?</b> The box on top checks parts, machines, tasks and date. Each line says what to do next, such as <b>Draft a purchase request</b>.</li><li><b>Parts.</b> List what you need. Fab OS checks stock, sets parts aside and names what’s short.</li><li><b>Tasks.</b> Drag cards across the board. Blocked tasks need a reason, and the owner gets told.</li><li><b>Start from an old project.</b> New project, <b>Copy from</b>, brings its parts, tasks and milestones with new dates.</li></ul>
+<h3>How the health score works</h3>
+<p>Every project starts at 100. Points come off for overdue or blocked tasks, missed milestones, short parts, a booked machine that’s down, a passed due date, or two quiet weeks. 80 and up is on track, 55 to 79 is watch, below that is at risk. Hover over the tag to see the reasons.</p>
+
+<h2 id="incubation">9. Ideas</h2>
+<img src="/guide/idea.jpg" alt="An idea with its scorecard and stage">
+<table><tr><th>Stage</th><th>To get in</th><th>Time limit</th></tr><tr><td>Prospect</td><td>An idea</td><td>2 weeks</td></tr><tr><td>Explore</td><td>A named contact</td><td>4 weeks</td></tr><tr><td>Prototype</td><td>A clear problem, an owner, a score of 70+</td><td>8 weeks</td></tr><tr><td>Incubation ready</td><td>A linked prototype project, and the lead’s decision</td><td></td></tr></table>
+<p>Rate five things from 1 to 5, and write what you saw. The score is a guide. People decide, and going past a gate early needs a written reason. Anyone on staff can raise a safety hold. Only an admin or the lead can clear it.</p>
+
+<h2 id="stock">10. Stock</h2>
+<p>Under <b>Resources</b>. Programs, projects and sessions draw on it.</p>
+<img src="/guide/item.jpg" alt="An item page with its place, use per week and history">
+<table><tr><th>To do this</th><th>Go here</th></tr><tr><td>Take or borrow</td><td>Press <b>Take</b> on any item. Switch on “I’ll bring it back” for tools. Undo works for 15 minutes</td></tr><tr><td>Return</td><td><b>On loan</b>, or say “return the multimeter”. Damaged and lost items open a report by themselves</td></tr><tr><td>Correct a number</td><td>On the item, <b>Count</b> next to the place</td></tr><tr><td>Count a whole shelf</td><td><b>Places</b>, choose one, <b>Count this place</b>. Count on a phone, then apply. Things taken while you count are allowed for</td></tr><tr><td>Run a class activity</td><td><b>Kits</b>. See how many you can make today, and take 30 at once. Reusable parts become loans</td></tr><tr><td>Buy</td><td><b>Buying</b> lists what to reorder and why. Tick items, draft a request, send it to the lead. Booking in a delivery updates stock</td></tr><tr><td>Label drawers</td><td><b>Labels</b>. Pick items or a whole place, print on A4 or sticker sheets</td></tr></table>
+<p>After three uses, an item shows how fast it goes and when it runs out. Before that, it says nothing rather than guess.</p>
+
+<h2 id="machines">11. Machines</h2>
+<p>Also under <b>Resources</b>.</p>
+<img src="/guide/machine.jpg" alt="A machine that is down, with its affected booking and a stand-in">
+<ul><li><b>Add from a template.</b> 3D printer, laser cutter, drill press, CNC, soldering station and power tool come with safety notes and a maintenance plan. Check both against the maker’s manual.</li><li><b>Inductions.</b> For risky machines, only cleared people can book. Trainers clear others once they’re cleared themselves.</li><li><b>Bookings.</b> Clashes are refused, and you get the next free slots. Press <b>Finish</b> afterwards to log the hours, which drive maintenance.</li><li><b>Problems.</b> Anyone can report. <b>Stops work</b> and <b>Safety</b> take the machine out of service at once and tell everyone who booked it. A machine with an open safety report can’t be put back.</li></ul>
+
+<h2 id="library">12. Library and checklists</h2>
+<ul><li><b>Library.</b> Procedures, safety pages, guides and lessons. Mark a page as must-read and everyone confirms it. If it changes, they confirm again.</li><li><b>Checklists.</b> Opening, closing and weekly care are there from the start. Edit them to fit your lab.</li><li><b>Weekly report.</b> Under <b>Impact</b>. Tasks, sessions, fixes and stock for any dates.</li></ul>
+
+<h2 id="phone">13. The mobile app</h2>
+<div class="phones"><img src="/guide/p-today.jpg" alt="Home on a phone"><img src="/guide/p-program.jpg" alt="A program on a phone"><img src="/guide/p-meet.jpg" alt="Taking attendance"></div>
+<ul><li><b>Attendance</b>, <b>Update</b> and <b>Risk</b> are one tap from the home screen.</li><li>The round button in the middle is the mic.</li><li><b>Scan</b> reads a label and opens the item or machine. You can also type the code.</li><li><b>No connection?</b> Keep going. Taking, returning, counting, reporting and adding tasks are saved on the phone and sent when you’re back online. Each is counted once, even if it’s sent twice.</li><li>New programs, budgets, reports, imports, labels, team and settings are on the desktop app.</li></ul>
+
+<h3 id="fix">Fixing mistakes</h3>
+<table><tr><th>What went wrong</th><th>How to fix it</th></tr>
+<tr><td>Imported the wrong sheet</td><td><b>Settings</b>, <b>Import</b>, <b>Undo it</b>. Anything already in use stays</td></tr>
+<tr><td>Typo in any name or detail</td><td><b>Edit</b> on that page or row. Codes like PGM-001 never change</td></tr>
+<tr><td>Took or added the wrong stock</td><td><b>Undo</b> in the message for 15 minutes. Admins can undo from the item’s history for 30 days</td></tr>
+<tr><td>Wrong count</td><td><b>Count</b> on the item</td></tr>
+<tr><td>Same item twice</td><td><b>Inventory</b>, <b>Tidy up</b>, merge them. Merging can’t be undone</td></tr>
+<tr><td>Wrong attendance</td><td>Open <b>Attendance</b> again and change the ticks</td></tr>
+<tr><td>Wrong weekly sessions</td><td><b>Edit</b>, <b>Delete</b>, <b>This and later ones</b></td></tr>
+<tr><td>Person or task in the wrong program</td><td><b>Edit</b>, change the program. Someone with attendance has to be added again instead</td></tr>
+<tr><td>Something added by mistake</td><td><b>Delete</b>. If it already has history, Fab OS says what to do instead, such as retire, archive or finish</td></tr>
+<tr><td>A big mess</td><td>The lead restores yesterday’s backup, under <b>Settings</b></td></tr></table>
+<p>The activity log can’t be edited. It shows who changed what, including corrections.</p>
+
+<h2 id="roles">14. Who can do what</h2>
+<table><tr><th></th><th>Lead</th><th>Admin</th><th>Trainer</th><th>Student mentor</th></tr><tr><td>Create programs, set budgets</td><td>Yes</td><td>Yes</td><td>No</td><td>No</td></tr><tr><td>Change a program’s plan, goals and money</td><td>Yes</td><td>Yes</td><td>If they run it</td><td>No</td></tr><tr><td>See money, risks and the impact report</td><td>Yes</td><td>Yes</td><td>Yes</td><td>No</td></tr><tr><td>Log a risk, issue or decision</td><td>Yes</td><td>Yes</td><td>Yes</td><td>No</td></tr><tr><td>Take, return, count, book, report</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td></tr><tr><td>Book in new stock, fix machines, run sessions</td><td>Yes</td><td>Yes</td><td>Yes</td><td>No</td></tr><tr><td>Edit projects</td><td>All</td><td>All</td><td>Their own</td><td>Their tasks</td></tr><tr><td>Edit items and machines, import, back up</td><td>Yes</td><td>Yes</td><td>No</td><td>No</td></tr><tr><td>Restore a backup</td><td>Yes</td><td>No</td><td>No</td><td>No</td></tr><tr><td>Approve purchases</td><td>Yes</td><td>Up to a limit the lead sets</td><td>No</td><td>No</td></tr><tr><td>Manage people</td><td>Everyone</td><td>Trainers and student mentors</td><td>No</td><td>No</td></tr><tr><td>Final incubation decision</td><td>Yes</td><td>No</td><td>No</td><td>No</td></tr></table>
+
+<h2 id="privacy">15. Voice and privacy</h2>
+<ul><li><b>On a computer with Chrome,</b> speech is understood on the computer itself. The first time, Chrome downloads a speech pack, which needs internet once.</li><li><b>On phones,</b> browsers usually can’t do this on the device yet. Fab OS then points you to the mic on your keyboard instead of sending your voice to the internet. On Android, you can add offline speech in the keyboard’s voice typing settings.</li><li>The lead can allow the browser’s online speech in Settings. It’s off by default, because it sends what you say to Google or Apple.</li><li>The app’s own pages are blocked from contacting any other address. All fonts, icons and code come from your own Fab OS address.</li><li>Every change is in the activity log with a name and time. Your records are stored with Cloudflare, in your account. <b>Check the log is intact</b> shows whether anyone edited it outside Fab OS.</li></ul>
+
+<h2 id="backup">16. Backups and updates</h2>
+<p>A backup is saved on every day someone changes something, and the last 14 are kept. They sit in the same Cloudflare account, so <b>download one each week</b> from <b>Settings</b>, <b>Backups and exports</b>, and keep it somewhere private.</p>
+<p><b>To go back:</b> the lead chooses <b>Restore</b> next to a backup, or picks a downloaded file. Today’s data is saved first, and everyone signs in again. Try this once in your first month.</p>
+<p>Photos and attached files aren’t in the backup file. Everything else is.</p>
+<p><b>To update:</b> back up, replace the project files with the new version, keep your own <code>wrangler.jsonc</code>, and deploy again. Your data stays where it is.</p>
+<div class="tip">A backup holds everyone’s details. Never put one on GitHub.</div>
+
+<h2 id="trouble">17. When something’s wrong</h2>
+<table><tr><th>What you see</th><th>What to do</th></tr><tr><td>The page doesn’t open on office Wi-Fi, but does on mobile data</td><td>Your network is blocking it. Ask IT to allow the address</td></tr><tr><td>“You’re not on the team yet”</td><td>Your email passed the sign-in but isn’t in Fab OS. An admin adds it to you in Team</td></tr><tr><td>The email code never arrives</td><td>Check spam. If it still doesn’t come, the email isn’t on the Cloudflare Access list</td></tr><tr><td>Forgot a password</td><td>An admin gives a new one in Team. For the lead: <b>I’m the lead and I’m locked out</b> on the sign-in page, with the setup code</td></tr><tr><td>“Too many tries”</td><td>Wait a minute or two. Repeated wrong tries make the wait longer</td></tr><tr><td>“Today’s free Cloudflare limit is used up”</td><td>It resets at 5:30 am in India. If it happens often, something is using it heavily. Look in the Cloudflare dashboard</td></tr><tr><td>Mic does nothing</td><td>Allow the microphone in the browser’s site settings. On phones, use the keyboard’s mic</td></tr><tr><td>An error with a short code</td><td>Find that code in the Cloudflare dashboard, under your Worker’s logs</td></tr></table>
+<p class="soft">Built by Vijay P</p>
+
+
+</main></div></body></html>

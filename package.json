@@ -1,0 +1,12 @@
+{
+  "name": "fab-os",
+  "version": "3.1.0",
+  "private": true,
+  "description": "Program management for makerspaces and learning labs: program health, goals, people, risks, budgets and impact, with the inventory and machines behind them. Runs on Cloudflare Workers.",
+  "license": "AGPL-3.0-only",
+  "author": "Vijay P",
+  "type": "module",
+  "scripts": { "dev": "wrangler dev", "deploy:demo": "wrangler deploy", "deploy:lab": "wrangler deploy --env lab", "test": "python3 -m pytest test -q" },
+  "dependencies": { "uqr": "^0.1.2" },
+  "devDependencies": { "wrangler": "^4.0.0" }
+}
