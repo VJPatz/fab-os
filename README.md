@@ -10,6 +10,8 @@ A program management tool for makerspaces and learning labs. It shows how every 
 Made-up data, resets daily. Please don't enter real names or details.
 Sign-in details are shown on the login page.
 
+Also ported to Vercel + Supabase (Postgres) for a private team deployment.
+
 ## The problem it solves
 
 A small team runs several programs at once: mentorships, school sessions, workshops, internships. The plan is in one sheet, attendance in another, stock in a third, and decisions in chat. Nobody can say which program is in trouble until it is, and every report is written from scratch.
