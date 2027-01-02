@@ -1,6 +1,6 @@
 # Fab OS
 
-A program management tool for makerspaces and learning labs. It shows how every program is doing, why, and what it needs next. Learners, sessions, goals, money, risks, parts and machines sit behind that one view. It runs on Cloudflare's free plan, with no server to look after and no AI model.
+A program management tool for makerspaces and learning labs. It shows how every program is doing, why, and what it needs next. Learners, sessions, goals, money, risks, parts and machines sit behind that one view.
 
 **Built by Vijay P**
 
